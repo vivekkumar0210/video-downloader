@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Social Media Video Downloader</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+
+    <div class="downloader-card">
+        <div class="header">
+            <h1 class="gradient-text">Video Downloader</h1>
+            <p class="subtitle">Instagram & Facebook Videos instantly</p>
+        </div>
+
+        <div class="form-group">
+            <div class="input-wrapper">
+                <label for="video-url" class="input-label">Paste Video Link Here</label>
+                <input 
+                    type="url" 
+                    id="video-url" 
+                    placeholder="https://www.instagram.com/p/..." 
+                    class="input-field"
+                >
+            </div>
+
+            <button id="download-btn" class="primary-btn">Fetch Video</button>
+        </div>
+
+        <div id="result-box" class="result-box hidden">
+            <div id="loading" class="loading-text hidden">
+                Processing your link... Please wait...
+            </div>
+
+            <div id="error-msg" class="error-msg hidden">
+                Invalid link or video not found.
+            </div>
+
+            <div id="success-box" class="success-box hidden">
+                <p class="success-text">✨ Video Ready to Download!</p>
+                <a id="final-download-link" href="#" target="_blank" class="download-btn">
+                    💾 Save Video (.mp4)
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <script src="/static/js/main.js"></script>
+</body>
+</html>
